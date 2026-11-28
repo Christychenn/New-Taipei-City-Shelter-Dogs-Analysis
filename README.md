@@ -115,7 +115,7 @@ wide to long format with `reshape2::melt()`, and plotted the three series togeth
 ## View the full analysis
 
 **[Open the rendered notebook](https://christychenn.github.io/
-New-Taipei-City-Shelter-Dogs-Analysis/final.nb.html)**
+new-taipei-city-shelter-dogs-analysis/final.nb.html)**
 to see every code chunk with its output and charts, without installing R.
 
 ## Running it
